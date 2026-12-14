@@ -12,7 +12,7 @@ description: Use to author, plan, and execute structured agent tasks and workflo
 // - Subtask document: this task depends on that task instance. Calling its function
 //   runs it as a blocking call; the subtask records its own state and output.
 // - Skill: a reference to stateless definitions. Run them through a subtask, or inline them.
-// Paths are relative to the importing document; update them when tasks move.
+// Update import paths when tasks move.
 // Before executing an imported function, read its document and transitive imports.
 @file:Import("../executable/2026-11-05-restack-app-tracing.md") // subtask
 @file:Import("../../.agents/skills/review-infra/SKILL.md")     // skill
